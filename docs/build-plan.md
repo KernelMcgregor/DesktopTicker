@@ -12,7 +12,7 @@ The MVP is the end of phase 7: a full-color LED board you can leave on your scre
 
 The framework is already in the repo: `CLAUDE.md`, `.claude/` skills and agents, docs, ADRs, CI, empty package folders with READMEs. This phase turns it into a running app.
 
-1. Push the repo to GitHub as `KernelMcgregor/OpenTicker`, then run `scripts/bootstrap-github.sh` once: it creates the labels, the milestones (one per phase) and the issues from `scripts/seed-issues.json`.
+1. Push the repo to GitHub as `KernelMcgregor/DesktopTicker`, then run `scripts/bootstrap-github.sh` once: it creates the labels, the milestones (one per phase) and the issues from `scripts/seed-issues.json`.
 2. Scaffold the Tauri app inside `apps/desktop` with `pnpm create tauri-app@latest` (Tauri v2, Vite, TypeScript, React; ADR 0002, 0009).
    1. The settings window uses React. The ticker renderer is plain TypeScript + Canvas, no framework.
    2. Two windows in `tauri.conf.json`: `ticker` and `settings`.
@@ -148,8 +148,8 @@ Each is one plugin, one issue and one PR, with fixture tests, using the `add-sou
 
 ## Phase 11 — Plugin SDK and third-party plugins (1–2 weeks)
 
-1. Publish `@openticker/plugin-sdk` with types, `defineSource()`, item builders and a local test runner that prints items in the terminal.
-2. Load plugins from `~/.openticker/plugins`: read `plugin.json`, show its permissions, ask the user to enable it.
+1. Publish `@desktopticker/plugin-sdk` with types, `defineSource()`, item builders and a local test runner that prints items in the terminal.
+2. Load plugins from `~/.desktopticker/plugins`: read `plugin.json`, show its permissions, ask the user to enable it.
 3. Run plugin code in a sandbox: the Web Worker boundary from ADR 0014, hardened: one worker per plugin, no DOM, network only through `ctx.http` for the hosts in its `plugin.json`.
 4. Hot-reload plugins on file change.
 5. Generic JSON plugin: URL + JSONPath field mapping, no code.

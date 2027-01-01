@@ -1,8 +1,18 @@
 // The ticker window: plain TypeScript and Canvas, no framework. The board (board.ts) draws once
 // into canvas tiles and moves them with compositor animations in whole-LED steps, so nothing runs
 // per frame (#135): channels of cards on the 16- and 32-row boards (#63), the strip otherwise.
-import { DEFAULT_LED_STYLE, type LedRows, type LedStyle, type LogoLookup } from "@openticker/core";
-import type { ChannelConfig, DisplayConfig, ItemsUpdate, TickerItem } from "@openticker/core/types";
+import {
+  DEFAULT_LED_STYLE,
+  type LedRows,
+  type LedStyle,
+  type LogoLookup,
+} from "@desktopticker/core";
+import type {
+  ChannelConfig,
+  DisplayConfig,
+  ItemsUpdate,
+  TickerItem,
+} from "@desktopticker/core/types";
 import { invoke } from "@tauri-apps/api/core";
 import { listen } from "@tauri-apps/api/event";
 import { startPluginHost } from "../plugin-host/host";

@@ -9,7 +9,7 @@ Accepted
 The ticker must be a transparent, frameless, always-on-top, resizable window on Mac and Windows. A terminal or CLI can't draw that. Electron can, but ships a 100+ MB browser per install. Native Swift / WinUI means two codebases.
 
 ## Decision
-Build with Tauri v2: a Rust core plus the system webview. The app runs as a menu-bar / tray accessory (no Dock icon, `LSUIElement` on Mac) with one ticker window and a settings window opened on demand. The command line is for development only; an optional `openticker` companion CLI may come later and only talks to the running app.
+Build with Tauri v2: a Rust core plus the system webview. The app runs as a menu-bar / tray accessory (no Dock icon, `LSUIElement` on Mac) with one ticker window and a settings window opened on demand. The command line is for development only; an optional `desktopticker` companion CLI may come later and only talks to the running app.
 
 ## Consequences
 - Small installers and low memory; one codebase for Mac, Windows and (cheaply) Linux.

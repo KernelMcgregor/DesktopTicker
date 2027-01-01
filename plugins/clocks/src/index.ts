@@ -1,6 +1,6 @@
 // The clocks plugin: one clock item per configured {label, tz}. No network; the renderer ticks
 // the time itself, so this only re-emits the zones (refreshMs in plugin.json).
-import { defineSource, type TickerItem } from "@openticker/plugin-sdk";
+import { defineSource, type TickerItem } from "@desktopticker/plugin-sdk";
 
 export interface ClockZone {
   readonly label: string;

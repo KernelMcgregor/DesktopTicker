@@ -19,7 +19,7 @@ pub const MAX_REFRESH_MS: u64 = 24 * 60 * 60 * 1_000;
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS, JsonSchema)]
 #[serde(rename_all = "camelCase", deny_unknown_fields)]
 #[ts(export, optional_fields)]
-#[schemars(title = "Open Ticker plugin manifest")]
+#[schemars(title = "Desktop Ticker plugin manifest")]
 pub struct PluginManifest {
     /// The JSON Schema the file follows, for editors. Ignored by the app.
     #[serde(rename = "$schema", skip_serializing_if = "Option::is_none")]

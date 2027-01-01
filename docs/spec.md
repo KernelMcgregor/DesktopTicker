@@ -1,10 +1,10 @@
-# Open Ticker: product spec
+# Desktop Ticker: product spec
 
-The source of truth for what Open Ticker does. If code and this file disagree, this file wins until an ADR changes it (`docs/adr/`). Data sources live in [data-sources.md](data-sources.md), the build order in [build-plan.md](build-plan.md), the look in [design.md](design.md).
+The source of truth for what Desktop Ticker does. If code and this file disagree, this file wins until an ADR changes it (`docs/adr/`). Data sources live in [data-sources.md](data-sources.md), the build order in [build-plan.md](build-plan.md), the look in [design.md](design.md).
 
 ## Overview
 
-Open Ticker is an open-source desktop app for Mac and Windows: a window you can resize to any shape that shows a live, LED-style feed of sports scores, betting lines, stocks, headlines, weather and world clocks. Every content type is a plugin, so anyone can add a new source by writing one small file.
+Desktop Ticker is an open-source desktop app for Mac and Windows: a window you can resize to any shape that shows a live, LED-style feed of sports scores, betting lines, stocks, headlines, weather and world clocks. Every content type is a plugin, so anyone can add a new source by writing one small file.
 
 **Goals**
 
@@ -32,12 +32,12 @@ Open Ticker is an open-source desktop app for Mac and Windows: a window you can 
 
 ## How it runs
 
-Open Ticker is a real desktop application, not a script you start from the terminal. You only use the command line while developing it; everyone else, including you day to day, double-clicks an app.
+Desktop Ticker is a real desktop application, not a script you start from the terminal. You only use the command line while developing it; everyone else, including you day to day, double-clicks an app.
 
 | Stage | What you do | What you get |
 | --- | --- | --- |
 | Developing | `pnpm tauri dev` in the project folder | The app opens and reloads instantly when you save a file |
-| Using it yourself | `pnpm tauri build --bundles app,dmg`, then drag `Open Ticker.app` into Applications | A normal Mac app you launch from Spotlight or at login |
+| Using it yourself | `pnpm tauri build --bundles app,dmg`, then drag `Desktop Ticker.app` into Applications | A normal Mac app you launch from Spotlight or at login |
 | Sharing it | Signed and notarized `.dmg` for Mac, `.msi` / `.exe` installer for Windows, built by GitHub Actions on each release tag | Anyone can install it without security warnings and gets auto-updates |
 
 **What it feels like as an app**
@@ -54,12 +54,12 @@ Open Ticker is a real desktop application, not a script you start from the termi
 
 **An optional command-line companion (later)**
 
-A small `openticker` command that talks to the running app over a local socket, for scripting and automation:
+A small `desktopticker` command that talks to the running app over a local socket, for scripting and automation:
 
-- `openticker say "Deploy finished" --for 30s` pushes a custom message onto the ticker.
-- `openticker profile "Game day"` switches profiles.
-- `openticker pause` / `resume`.
-- The same commands work as `openticker://` links, so Shortcuts, Raycast or a cron job can drive the ticker.
+- `desktopticker say "Deploy finished" --for 30s` pushes a custom message onto the ticker.
+- `desktopticker profile "Game day"` switches profiles.
+- `desktopticker pause` / `resume`.
+- The same commands work as `desktopticker://` links, so Shortcuts, Raycast or a cron job can drive the ticker.
 
 ## Feature spec
 
@@ -168,7 +168,7 @@ The app has one ticker window, one settings window and a tray / menu-bar icon. E
 ### 7. Plugin system
 
 1. A plugin is a folder with `plugin.json` (name, version, permissions, config schema) and an `index.ts` / `index.js`.
-2. Plugins live in a user folder (`~/.openticker/plugins`) and hot-reload when files change.
+2. Plugins live in a user folder (`~/.desktopticker/plugins`) and hot-reload when files change.
 3. Each plugin declares which domains it may call; the core does all network requests and caching for it.
 4. The core ships a "Generic JSON" plugin: point it at a URL, map fields with JSONPath, and get ticker items without writing code.
 5. **Later:** a community registry (a GitHub repo index) browsable from settings.
@@ -187,9 +187,9 @@ Every default source is free and needs no key; each module has swappable provide
 
 ## Architecture
 
-Open Ticker is a Tauri v2 app: a Rust core does all fetching, caching and scheduling, and two web views draw the ticker and the settings. Plugins are the only place that knows about any specific API.
+Desktop Ticker is a Tauri v2 app: a Rust core does all fetching, caching and scheduling, and two web views draw the ticker and the settings. Plugins are the only place that knows about any specific API.
 
-![Open Ticker architecture: sources, Rust core, two webviews](images/architecture.png)
+![Desktop Ticker architecture: sources, Rust core, two webviews](images/architecture.png)
 
 Data flows one way: sources → core (HTTP) → plugin worker (parse) → core (validate, cache) → `items:updated` (then any `game:event`) → ticker (ADR 0014). Settings flow back only through the config file.
 
@@ -313,7 +313,7 @@ export default defineSource({
 
 ### The config file
 
-One `config.json` in the app's config folder (on macOS `~/Library/Application Support/dev.openticker.desktop/`, on Windows `%APPDATA%\dev.openticker.desktop\`). It's defined in Rust and has a generated JSON Schema (`packages/core/src/generated/config.schema.json`; point `"$schema"` at it for editor checks). Every field has a default, so a partial file works; unknown fields are rejected so typos are reported (ADR 0015). The app writes the defaults if the file is missing, watches it, and applies a valid change live (modules and `display` now; `window` with #102 / #110). `display.ledRows` is 8, 16, 32 or 64; `style: "clean"` and modes other than `scroll` are accepted but not drawn yet (a warning is logged); an invalid file is reported and left alone while the app keeps the last good config. Keys never go in it, not even in a module's own settings (ADR 0008). When an update brings a new built-in module, it's added to an existing file once, on, with its defaults, and its id is recorded in `offeredModules`; a module you delete afterwards stays deleted (ADR 0024).
+One `config.json` in the app's config folder (on macOS `~/Library/Application Support/dev.desktopticker.desktop/`, on Windows `%APPDATA%\dev.desktopticker.desktop\`). It's defined in Rust and has a generated JSON Schema (`packages/core/src/generated/config.schema.json`; point `"$schema"` at it for editor checks). Every field has a default, so a partial file works; unknown fields are rejected so typos are reported (ADR 0015). The app writes the defaults if the file is missing, watches it, and applies a valid change live (modules and `display` now; `window` with #102 / #110). `display.ledRows` is 8, 16, 32 or 64; `style: "clean"` and modes other than `scroll` are accepted but not drawn yet (a warning is logged); an invalid file is reported and left alone while the app keeps the last good config. Keys never go in it, not even in a module's own settings (ADR 0008). When an update brings a new built-in module, it's added to an existing file once, on, with its defaults, and its id is recorded in `offeredModules`; a module you delete afterwards stays deleted (ADR 0024).
 
 ```json
 {
@@ -367,7 +367,6 @@ The biggest risk is relying on ESPN's undocumented API. The adapter design and t
 **Open questions**
 
 - Settings UI framework: React, chosen for now (ADR 0009). Revisit only before Phase 9 (settings window) starts.
-- Does the name "Open Ticker" clash with TICKR (open-tickr.net) or an existing repo or domain?
 - Should Linux be supported from day one? Tauri makes it cheap, but transparency differs by desktop environment.
 - Should a physical LED panel (Raspberry Pi) output be on the roadmap, sharing the same renderer?
 

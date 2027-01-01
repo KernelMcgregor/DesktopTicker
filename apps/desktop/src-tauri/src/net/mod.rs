@@ -27,9 +27,9 @@ pub mod image;
 
 /// Sent with every request: sources ask to know who's calling (data-sources.md).
 pub const USER_AGENT: &str = concat!(
-    "OpenTicker/",
+    "DesktopTicker/",
     env!("CARGO_PKG_VERSION"),
-    " (+https://github.com/KernelMcgregor/OpenTicker)"
+    " (+https://github.com/KernelMcgregor/DesktopTicker)"
 );
 
 /// Responses larger than this are refused: source data is untrusted.

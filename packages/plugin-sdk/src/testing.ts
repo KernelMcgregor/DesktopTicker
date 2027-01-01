@@ -1,5 +1,5 @@
 // Test helpers for plugins: a fake `ctx` that serves saved responses (fixtures) and never touches
-// the network. `import { fakeContext } from "@openticker/plugin-sdk/testing"`.
+// the network. `import { fakeContext } from "@desktopticker/plugin-sdk/testing"`.
 
 import { type Feed, type HttpAuth, HttpError, type HttpOptions, type SourceContext } from "./index";
 

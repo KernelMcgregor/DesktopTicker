@@ -1,6 +1,6 @@
 // The order of a league's games on its channel (#236): games with a followed team first, then
 // live games, then the rest by start time. Followed games keep the same order among themselves.
-import type { TickerItem } from "@openticker/plugin-sdk";
+import type { TickerItem } from "@desktopticker/plugin-sdk";
 
 /** The most followed teams read from config. */
 export const MAX_MY_TEAMS = 50;

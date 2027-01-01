@@ -13,9 +13,9 @@ use keyring_core::{CredentialStore, Error};
 
 /// The keychain service. Dev builds get their own, so they never touch an installed app's keys.
 pub const SERVICE: &str = if cfg!(debug_assertions) {
-    "dev.openticker.desktop.dev"
+    "dev.desktopticker.desktop.dev"
 } else {
-    "dev.openticker.desktop"
+    "dev.desktopticker.desktop"
 };
 
 /// The longest value accepted, in UTF-8 bytes. Windows stores values as UTF-16 in at most 2560

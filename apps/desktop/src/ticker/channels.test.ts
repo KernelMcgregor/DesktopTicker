@@ -1,4 +1,4 @@
-import type { ChannelConfig, TickerItem } from "@openticker/core/types";
+import type { ChannelConfig, TickerItem } from "@desktopticker/core/types";
 import { describe, expect, it } from "vitest";
 import { boardChannels } from "./channels";
 

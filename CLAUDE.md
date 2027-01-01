@@ -116,9 +116,9 @@ pnpm lint                         # Biome check: lint + format, no writes
 pnpm format                       # Biome, formats only (lint fixes: pnpm exec biome check --write .)
 pnpm typecheck                    # tsc in every package (Turborepo)
 pnpm test                         # Vitest in every package (Turborepo)
-pnpm --filter @openticker/core test   # one package only
+pnpm --filter @desktopticker/core test   # one package only
 pnpm playground                   # renderer playground: every style × size, scrolling (perf: /perf.html, logos: /logos.html)
-pnpm --filter @openticker/core test:browser   # renderer golden PNGs in headless Chromium (-u to update)
+pnpm --filter @desktopticker/core test:browser   # renderer golden PNGs in headless Chromium (-u to update)
 pnpm --dir apps/desktop build     # needed once on a fresh clone before cargo: Tauri checks apps/desktop/dist exists
 cargo fmt --all -- --check        # Rust format check
 cargo clippy --all-targets -- -D warnings
@@ -128,7 +128,7 @@ pnpm tauri build --bundles app,dmg   # a local Mac build, unsigned (first checke
 pnpm fixtures:record <plugin>     # save fresh real responses listed in fixtures/<plugin>/cases.json (by hand, never in CI)
 ```
 
-CI (`.github/workflows/ci.yml`) runs TS lint, types and tests on Ubuntu, renderer goldens on macOS, and Rust fmt, clippy and tests on macOS and Windows, each job only when a change can affect it. First time running goldens locally: `pnpm --filter @openticker/core exec playwright install chromium`.
+CI (`.github/workflows/ci.yml`) runs TS lint, types and tests on Ubuntu, renderer goldens on macOS, and Rust fmt, clippy and tests on macOS and Windows, each job only when a change can affect it. First time running goldens locally: `pnpm --filter @desktopticker/core exec playwright install chromium`.
 
 ## Conventions
 

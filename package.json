@@ -1,5 +1,5 @@
 {
-  "name": "open-ticker",
+  "name": "desktop-ticker",
   "private": true,
   "packageManager": "pnpm@12.23.0",
   "engines": {
@@ -7,13 +7,13 @@
   },
   "scripts": {
     "tauri": "pnpm --dir apps/desktop tauri",
-    "playground": "pnpm --filter @openticker/core playground",
+    "playground": "pnpm --filter @desktopticker/core playground",
     "lint": "biome check .",
     "format": "biome format --write .",
     "typecheck": "turbo run typecheck",
     "test": "turbo run test",
-    "gen:types": "node -e \"require('fs').rmSync('packages/core/src/generated',{recursive:true,force:true})\" && cargo test -p open-ticker export_bindings --quiet",
-    "fixtures:record": "cargo run -q -p open-ticker --example fixtures_record --"
+    "gen:types": "node -e \"require('fs').rmSync('packages/core/src/generated',{recursive:true,force:true})\" && cargo test -p desktop-ticker export_bindings --quiet",
+    "fixtures:record": "cargo run -q -p desktop-ticker --example fixtures_record --"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",

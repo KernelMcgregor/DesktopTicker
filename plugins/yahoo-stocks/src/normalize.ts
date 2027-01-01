@@ -1,7 +1,7 @@
 // Pure: one Yahoo v8 chart response in, one quote out, from `chart.result[0].meta`. The endpoint is
 // unofficial, so every field it sends is read here and nowhere else (README.md), and anything
 // missing or odd drops that field, or the quote, rather than throwing.
-import type { MarketState, Quote } from "@openticker/plugin-sdk/stocks";
+import type { MarketState, Quote } from "@desktopticker/plugin-sdk/stocks";
 
 export interface Options {
   /**

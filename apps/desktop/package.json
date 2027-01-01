@@ -1,5 +1,5 @@
 {
-  "name": "@openticker/desktop",
+  "name": "@desktopticker/desktop",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -11,12 +11,12 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@openticker/core": "workspace:*",
-    "@openticker/plugin-clocks": "workspace:*",
-    "@openticker/plugin-espn-scores": "workspace:*",
-    "@openticker/plugin-rss-headlines": "workspace:*",
-    "@openticker/plugin-sdk": "workspace:*",
-    "@openticker/plugin-yahoo-stocks": "workspace:*",
+    "@desktopticker/core": "workspace:*",
+    "@desktopticker/plugin-clocks": "workspace:*",
+    "@desktopticker/plugin-espn-scores": "workspace:*",
+    "@desktopticker/plugin-rss-headlines": "workspace:*",
+    "@desktopticker/plugin-sdk": "workspace:*",
+    "@desktopticker/plugin-yahoo-stocks": "workspace:*",
     "@tauri-apps/api": "^2",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"

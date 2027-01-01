@@ -14,7 +14,7 @@ Owns:
 - Animations and transitions, the interruption queue, reduce-motion fallbacks.
 - The renderer playground (`pnpm playground`), its `/channels.html` page, its `/perf` page, its `/logos` page (drop a logo, see `ledLogo` at every size; the file never leaves the page), and the golden-image tests.
 
-Plugins and the SDK import only `@openticker/core/types` (the item contract), never the renderer, which needs the DOM.
+Plugins and the SDK import only `@desktopticker/core/types` (the item contract), never the renderer, which needs the DOM.
 
 Must not: import or special-case any plugin; branch on anything but `item.kind`; touch the network or Tauri APIs (the ticker window in `apps/desktop` feeds it items).
 

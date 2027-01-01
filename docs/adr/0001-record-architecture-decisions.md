@@ -6,7 +6,7 @@ Date: 2026-12-04
 Accepted
 
 ## Context
-Decisions about Open Ticker are made across many sessions, often with AI coding agents. Without a record, agents and contributors re-open settled questions or drift from the spec.
+Decisions about Desktop Ticker are made across many sessions, often with AI coding agents. Without a record, agents and contributors re-open settled questions or drift from the spec.
 
 ## Decision
 Every significant decision gets a short ADR in `docs/adr/`, numbered in order, with Context, Decision and Consequences. When a decision changes behaviour, `docs/spec.md` (or `docs/data-sources.md`) is updated in the same change.

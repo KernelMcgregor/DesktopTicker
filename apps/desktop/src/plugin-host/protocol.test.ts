@@ -1,4 +1,4 @@
-import { defineSource, HttpError } from "@openticker/plugin-sdk";
+import { defineSource, HttpError } from "@desktopticker/plugin-sdk";
 import { describe, expect, it } from "vitest";
 import { createWorkerHandler, type FromWorker, type RunnableSource, toErrorData } from "./protocol";
 

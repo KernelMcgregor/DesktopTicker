@@ -13,7 +13,7 @@ import {
   TapeView,
   type TickerItem,
   typeLadder,
-} from "@openticker/core";
+} from "@desktopticker/core";
 import font4x6 from "../../../../assets/fonts/4x6.bdf?raw";
 import font5x7 from "../../../../assets/fonts/5x7.bdf?raw";
 import font6x10 from "../../../../assets/fonts/6x10.bdf?raw";

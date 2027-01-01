@@ -1,7 +1,7 @@
 // Adaptive refresh (data-sources.md, "Refresh policy"): how soon to read the boards again, from the
 // games just read. The core clamps the answer to plugin.json's minRefreshMs, backs off on 429 / 5xx
 // and keeps ESPN to 1 request a second; this only says what the games call for.
-import type { TickerItem } from "@openticker/plugin-sdk";
+import type { TickerItem } from "@desktopticker/plugin-sdk";
 
 /** A followed game is live, or about to start. */
 export const LIVE_MS = 15_000;

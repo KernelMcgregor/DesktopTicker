@@ -8,7 +8,7 @@ Module: stocks (default). Built in: Phase 7.
 
 **Channels:** two groups (ADR 0032), labelled in `plugin.json`: STOCKS (`MKT`, green) and CRYPTO (`CRY`, `#F7931A`). A quote's group is its asset class, so a coin listed in `symbols` still plays on CRYPTO. A channel with no quotes isn't played.
 
-**Produces:** one `quote` item per symbol Yahoo knows, id `quote:{SYMBOL}` (the symbol asked for), `group` `STOCKS` or `CRYPTO`: the stocks, then the coins, each in watchlist order with `rank` its position on its channel, `url` its page on `finance.yahoo.com`. Built by `defineQuoteSource()` in `@openticker/plugin-sdk/stocks`, which every stocks provider shares; this plugin is only the `QuoteProvider`. From `chart.result[0].meta`:
+**Produces:** one `quote` item per symbol Yahoo knows, id `quote:{SYMBOL}` (the symbol asked for), `group` `STOCKS` or `CRYPTO`: the stocks, then the coins, each in watchlist order with `rank` its position on its channel, `url` its page on `finance.yahoo.com`. Built by `defineQuoteSource()` in `@desktopticker/plugin-sdk/stocks`, which every stocks provider shares; this plugin is only the `QuoteProvider`. From `chart.result[0].meta`:
 
 - `price`: `regularMarketPrice`. Previous close: `chartPreviousClose` (with a one-day range, the last session's close), else `previousClose`. `change` and `changePct` are computed from those two, the change rounded to Yahoo's `priceHint` decimals and the percent to 2.
 - `name`: `longName`, else `shortName`, plain text, one line, 40 characters at most; a coin's without its currency (`Bitcoin`, not `Bitcoin USD`).

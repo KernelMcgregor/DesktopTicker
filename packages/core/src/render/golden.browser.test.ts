@@ -1,5 +1,5 @@
 // Golden-image tests (renderer-change skill): each playground scene drawn in headless Chromium and
-// compared with its committed PNG. Run with `pnpm --filter @openticker/core test:browser`; after a
+// compared with its committed PNG. Run with `pnpm --filter @desktopticker/core test:browser`; after a
 // deliberate change, update the references with `-u` and say why in the PR.
 import { describe, expect, it } from "vitest";
 import { page, server } from "vitest/browser";

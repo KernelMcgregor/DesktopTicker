@@ -2,7 +2,7 @@
 export function App() {
   return (
     <main>
-      <h1>Open Ticker settings</h1>
+      <h1>Desktop Ticker settings</h1>
     </main>
   );
 }

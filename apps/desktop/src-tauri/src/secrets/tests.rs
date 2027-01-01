@@ -107,15 +107,15 @@ fn an_unavailable_keychain_errors_instead_of_panicking() {
 fn real_keychain_round_trip() {
     let secrets = Secrets::open();
     let name = format!("test-{}", std::process::id());
-    secrets.set("openticker-test", &name, "s3cret").unwrap();
+    secrets.set("desktopticker-test", &name, "s3cret").unwrap();
     assert_eq!(
         secrets
-            .get("openticker-test", &name)
+            .get("desktopticker-test", &name)
             .unwrap()
             .unwrap()
             .expose(),
         "s3cret"
     );
-    secrets.delete("openticker-test", &name).unwrap();
-    assert_eq!(secrets.get("openticker-test", &name).unwrap(), None);
+    secrets.delete("desktopticker-test", &name).unwrap();
+    assert_eq!(secrets.get("desktopticker-test", &name).unwrap(), None);
 }

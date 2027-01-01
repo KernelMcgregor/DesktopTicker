@@ -1,4 +1,4 @@
-import type { TickerItem } from "@openticker/plugin-sdk";
+import type { TickerItem } from "@desktopticker/plugin-sdk";
 import { describe, expect, it } from "vitest";
 import eplNext from "../../../fixtures/espn-scores/epl-20261212-2026-12-06.json" with {
   type: "json",

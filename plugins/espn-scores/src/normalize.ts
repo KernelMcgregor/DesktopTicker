@@ -1,7 +1,7 @@
 // Pure: one ESPN scoreboard in, game items out. ESPN's API is undocumented, so every field it sends
 // is read here and nowhere else (README.md), and anything missing or odd drops that field, or that
 // game, rather than throwing.
-import type { TickerItem } from "@openticker/plugin-sdk";
+import type { TickerItem } from "@desktopticker/plugin-sdk";
 import type { League, Sport } from "./espn";
 
 type Game = Extract<TickerItem, { kind: "game" }>;

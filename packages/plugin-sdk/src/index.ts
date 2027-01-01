@@ -1,12 +1,12 @@
-// @openticker/plugin-sdk: what a plugin author imports (ADR 0004, ADR 0014).
+// @desktopticker/plugin-sdk: what a plugin author imports (ADR 0004, ADR 0014).
 //
 // A plugin is `defineSource({ id, fetch })` plus a `plugin.json`. Everything the core trusts
 // (hosts, refresh intervals, config schema) is in `plugin.json`; the code only fetches and
 // normalizes. Plugins run in a Web Worker with no `fetch`, DOM or Tauri access: the network is
 // `ctx.http`, which the core checks against the plugin's declared hosts.
 //
-// The item contract and the API version come from the Rust model via @openticker/core (ADR 0010).
-// Only the contract (`@openticker/core/types`), never the renderer: plugins don't get the DOM.
+// The item contract and the API version come from the Rust model via @desktopticker/core (ADR 0010).
+// Only the contract (`@desktopticker/core/types`), never the renderer: plugins don't get the DOM.
 
 import type {
   Feed,
@@ -14,7 +14,7 @@ import type {
   HttpErrorKind,
   TickerItem,
   WireHttpAuth,
-} from "@openticker/core/types";
+} from "@desktopticker/core/types";
 
 export type {
   Feed,
@@ -22,8 +22,8 @@ export type {
   HttpErrorData,
   HttpErrorKind,
   TickerItem,
-} from "@openticker/core/types";
-export { PLUGIN_API_VERSION } from "@openticker/core/types";
+} from "@desktopticker/core/types";
+export { PLUGIN_API_VERSION } from "@desktopticker/core/types";
 
 /**
  * Names one of the plugin's own keys for the core to add to a request. The plugin never sees the

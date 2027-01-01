@@ -2,7 +2,7 @@ import { playwright } from "@vitest/browser-playwright";
 import { defineConfig } from "vitest/config";
 
 // Two projects: fast node unit tests (`pnpm test`), and golden-image tests in headless Chromium
-// (`pnpm --filter @openticker/core test:browser`, the macOS CI golden job).
+// (`pnpm --filter @desktopticker/core test:browser`, the macOS CI golden job).
 export default defineConfig({
   test: {
     projects: [

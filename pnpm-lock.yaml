@@ -215,22 +215,22 @@ importers:
 
   apps/desktop:
     dependencies:
-      '@openticker/core':
+      '@desktopticker/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@openticker/plugin-clocks':
+      '@desktopticker/plugin-clocks':
         specifier: workspace:*
         version: link:../../plugins/clocks
-      '@openticker/plugin-espn-scores':
+      '@desktopticker/plugin-espn-scores':
         specifier: workspace:*
         version: link:../../plugins/espn-scores
-      '@openticker/plugin-rss-headlines':
+      '@desktopticker/plugin-rss-headlines':
         specifier: workspace:*
         version: link:../../plugins/rss-headlines
-      '@openticker/plugin-sdk':
+      '@desktopticker/plugin-sdk':
         specifier: workspace:*
         version: link:../../packages/plugin-sdk
-      '@openticker/plugin-yahoo-stocks':
+      '@desktopticker/plugin-yahoo-stocks':
         specifier: workspace:*
         version: link:../../plugins/yahoo-stocks
       '@tauri-apps/api':
@@ -288,7 +288,7 @@ importers:
 
   packages/plugin-sdk:
     dependencies:
-      '@openticker/core':
+      '@desktopticker/core':
         specifier: workspace:*
         version: link:../core
     devDependencies:
@@ -301,7 +301,7 @@ importers:
 
   plugins/clocks:
     dependencies:
-      '@openticker/plugin-sdk':
+      '@desktopticker/plugin-sdk':
         specifier: workspace:*
         version: link:../../packages/plugin-sdk
     devDependencies:
@@ -314,7 +314,7 @@ importers:
 
   plugins/espn-scores:
     dependencies:
-      '@openticker/plugin-sdk':
+      '@desktopticker/plugin-sdk':
         specifier: workspace:*
         version: link:../../packages/plugin-sdk
     devDependencies:
@@ -327,7 +327,7 @@ importers:
 
   plugins/rss-headlines:
     dependencies:
-      '@openticker/plugin-sdk':
+      '@desktopticker/plugin-sdk':
         specifier: workspace:*
         version: link:../../packages/plugin-sdk
     devDependencies:
@@ -340,7 +340,7 @@ importers:
 
   plugins/yahoo-stocks:
     dependencies:
-      '@openticker/plugin-sdk':
+      '@desktopticker/plugin-sdk':
         specifier: workspace:*
         version: link:../../packages/plugin-sdk
     devDependencies:

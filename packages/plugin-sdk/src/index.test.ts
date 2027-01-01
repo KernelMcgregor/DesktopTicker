@@ -4,7 +4,7 @@ import { fakeContext } from "./testing";
 
 const fetch = async () => ({ items: [] });
 
-describe("@openticker/plugin-sdk", () => {
+describe("@desktopticker/plugin-sdk", () => {
   it("exposes the plugin API version", () => {
     expect(PLUGIN_API_VERSION).toBe(1);
   });

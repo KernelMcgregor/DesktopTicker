@@ -1,6 +1,6 @@
 // The headlines plugin: RSS and Atom feeds, parsed by the core (ctx.http.getFeed, ADR 0022), mixed
 // round-robin and deduped into headline items. Hosts and refresh intervals are in plugin.json.
-import { defineSource, HttpError } from "@openticker/plugin-sdk";
+import { defineSource, HttpError } from "@desktopticker/plugin-sdk";
 import {
   CATEGORIES,
   type Category,

@@ -1,5 +1,5 @@
 {
-  "name": "@openticker/plugin-rss-headlines",
+  "name": "@desktopticker/plugin-rss-headlines",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@openticker/plugin-sdk": "workspace:*"
+    "@desktopticker/plugin-sdk": "workspace:*"
   },
   "devDependencies": {
     "typescript": "catalog:",

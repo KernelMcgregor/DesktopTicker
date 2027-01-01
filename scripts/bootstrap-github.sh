@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# One-time GitHub setup for Open Ticker: labels, one milestone per build phase, an epic per phase,
+# One-time GitHub setup for Desktop Ticker: labels, one milestone per build phase, an epic per phase,
 # and one issue per build step (from scripts/seed-issues.json), linked as sub-issues of their epic
 # and "blocked by" the step before them, so agents pick them up in order.
 #
-#   scripts/bootstrap-github.sh [owner/repo]        (default: KernelMcgregor/OpenTicker)
+#   scripts/bootstrap-github.sh [owner/repo]        (default: KernelMcgregor/DesktopTicker)
 #
 # Needs: gh (logged in with repo scope) and jq. Safe to re-run: labels are updated, milestones and
 # issues that already exist (same title) are skipped.
 set -euo pipefail
 
-REPO="${1:-KernelMcgregor/OpenTicker}"
+REPO="${1:-KernelMcgregor/DesktopTicker}"
 SEED="$(cd "$(dirname "$0")" && pwd)/seed-issues.json"
 command -v gh >/dev/null || { echo "Install the GitHub CLI: https://cli.github.com"; exit 1; }
 command -v jq >/dev/null || { echo "Install jq: https://jqlang.org"; exit 1; }

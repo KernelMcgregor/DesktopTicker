@@ -1,8 +1,8 @@
 // Yahoo Finance's v8 chart endpoint, the one Yahoo endpoint this plugin reads. Unofficial; the v7
 // quote endpoint needs a cookie and crumb and is never used (docs/data-sources.md). Every field is
 // read in normalize.ts; nothing here reads one.
-import { type Http, HttpError, isHttpError } from "@openticker/plugin-sdk";
-import { isSymbol, type QuoteProvider } from "@openticker/plugin-sdk/stocks";
+import { type Http, HttpError, isHttpError } from "@desktopticker/plugin-sdk";
+import { isSymbol, type QuoteProvider } from "@desktopticker/plugin-sdk/stocks";
 import { isNotFound, normalize } from "./normalize";
 
 const API = "https://query1.finance.yahoo.com/v8/finance/chart";

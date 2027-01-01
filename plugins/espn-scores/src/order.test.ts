@@ -1,4 +1,4 @@
-import { fakeContext } from "@openticker/plugin-sdk/testing";
+import { fakeContext } from "@desktopticker/plugin-sdk/testing";
 import { describe, expect, it } from "vitest";
 import nfl from "../../../fixtures/espn-scores/nfl-scoreboard-2026-12-06.json" with {
   type: "json",

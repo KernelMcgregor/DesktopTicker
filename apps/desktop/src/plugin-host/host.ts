@@ -1,6 +1,6 @@
 // The ticker page's side of the plugin host (ADR 0014): starts the worker, passes the core's fetch
 // requests in, and the worker's `ctx.http` calls and results out to the core.
-import type { FetchRequest } from "@openticker/core/types";
+import type { FetchRequest } from "@desktopticker/core/types";
 import { invoke } from "@tauri-apps/api/core";
 import { listen } from "@tauri-apps/api/event";
 import { type FromWorker, type ToWorker, toErrorData } from "./protocol";

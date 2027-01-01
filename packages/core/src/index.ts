@@ -1,4 +1,4 @@
-// @openticker/core: item types, the layout engine and the LED and clean renderers.
+// @desktopticker/core: item types, the layout engine and the LED and clean renderers.
 // The item types are generated from the Rust model (ADR 0010).
 
 export { type BitmapFont, type Glyph, parseBdf } from "./led/bdf";

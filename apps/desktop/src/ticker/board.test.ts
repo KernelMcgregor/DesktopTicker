@@ -1,4 +1,4 @@
-import { DEFAULT_LED_STYLE } from "@openticker/core";
+import { DEFAULT_LED_STYLE } from "@desktopticker/core";
 import { describe, expect, it, vi } from "vitest";
 import { type Board, restyleBoard } from "./board";
 
