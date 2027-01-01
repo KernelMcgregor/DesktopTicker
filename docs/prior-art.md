@@ -14,4 +14,4 @@ No existing open-source desktop app does all of this. Each project below solves 
 | [Übersicht](https://github.com/felixhageloh/uebersicht) | Mac desktop widgets written as small web apps | The "drop a file in a folder and it hot-reloads" plugin experience |
 | [MenuScores](https://github.com/daniyalmaster693/MenuScores) | GPL-3.0 Mac menu-bar scores app (Swift) | How ESPN game data is parsed into live states. Notifications for game start and score changes. |
 
-Naming: TICKR's original site is open-tickr.net. Check GitHub, npm and domain availability for "Open Ticker" before you commit; "OpenTicker" or "Marquee" are fallbacks.
+Naming: the app is called Desktop Ticker (it started as Open Ticker, ADR 0036). Before the first release, check that npm and a domain are free for the new name. TICKR's original site is open-tickr.net.

@@ -11,7 +11,7 @@ import {
   type LogoFile,
   ledLogo,
   type Rgb,
-} from "@openticker/core";
+} from "@desktopticker/core";
 
 /** Asks the core for a logo: the `logo` command's bytes, framed as `readLogo` reads them. */
 export type FetchLogo = (source: string, url: string) => Promise<ArrayBuffer>;

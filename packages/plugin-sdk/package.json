@@ -1,5 +1,5 @@
 {
-  "name": "@openticker/plugin-sdk",
+  "name": "@desktopticker/plugin-sdk",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -13,7 +13,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@openticker/core": "workspace:*"
+    "@desktopticker/core": "workspace:*"
   },
   "devDependencies": {
     "typescript": "catalog:",

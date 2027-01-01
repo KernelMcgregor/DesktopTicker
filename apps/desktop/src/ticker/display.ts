@@ -1,7 +1,7 @@
 // The `display` section of config.json, as the renderer takes it. Pure, so it's tested without a
 // window. Style and mode values the renderer can't draw yet are reported, not guessed at.
-import { LED_COLORS, type LedRows, type LedStyle } from "@openticker/core";
-import type { DisplayConfig, LedConfig } from "@openticker/core/types";
+import { LED_COLORS, type LedRows, type LedStyle } from "@desktopticker/core";
+import type { DisplayConfig, LedConfig } from "@desktopticker/core/types";
 
 /** The LED look from config: a named color is a single-color palette; `rgb` is full color. */
 export function ledStyle(led: LedConfig): LedStyle {

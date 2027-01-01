@@ -1,7 +1,7 @@
 // The days a league's channel shows besides today (#264, #248): last night's finals and the next
 // days' games. ESPN's scoreboard takes one day per request (it answers a `dates` range with a
 // 400), so each extra day is read once per day (ESPN's) and kept here, not on every refresh.
-import type { TickerItem } from "@openticker/plugin-sdk";
+import type { TickerItem } from "@desktopticker/plugin-sdk";
 import type { League } from "./espn";
 
 /** The most past and future days, as in plugin.json's `window`. */

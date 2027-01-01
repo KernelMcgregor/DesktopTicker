@@ -75,7 +75,7 @@ jobs:
       - if: steps.has.outputs.lock == 'true'
         run: pnpm test
       - if: steps.has.outputs.lock == 'true'
-        run: pnpm --filter @openticker/core build:playground
+        run: pnpm --filter @desktopticker/core build:playground
 
   goldens:
     # Renderer golden images (PNG) in headless Chromium. The references are macOS renders (the
@@ -94,8 +94,8 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @openticker/core exec playwright install chromium
-      - run: pnpm --filter @openticker/core test:browser
+      - run: pnpm --filter @desktopticker/core exec playwright install chromium
+      - run: pnpm --filter @desktopticker/core test:browser
       - if: failure()
         uses: actions/upload-artifact@v4
         with:

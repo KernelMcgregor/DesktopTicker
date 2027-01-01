@@ -1,6 +1,6 @@
-import { HttpError } from "@openticker/plugin-sdk";
-import { MIN_GAP_MS, PASS_MS, type StocksConfig, spread } from "@openticker/plugin-sdk/stocks";
-import { fakeContext } from "@openticker/plugin-sdk/testing";
+import { HttpError } from "@desktopticker/plugin-sdk";
+import { MIN_GAP_MS, PASS_MS, type StocksConfig, spread } from "@desktopticker/plugin-sdk/stocks";
+import { fakeContext } from "@desktopticker/plugin-sdk/testing";
 import { describe, expect, it } from "vitest";
 import aapl from "../../../fixtures/yahoo-stocks/aapl-closed-2026-12-06.json" with { type: "json" };
 import amzn from "../../../fixtures/yahoo-stocks/amzn-closed-2026-12-06.json" with { type: "json" };

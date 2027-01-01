@@ -1,11 +1,11 @@
-# Open Ticker: monorepo and build skills
+# Desktop Ticker: monorepo and build skills
 
 One repo holds the Rust core, the TypeScript renderer and settings UI, the plugin SDK and every built-in plugin. AI coding agents work inside it under written rules (`CLAUDE.md`) and project skills (`.claude/skills/`), so the code stays reviewed, tested and consistent instead of vibe-coded.
 
 ## Repository layout
 
 ```
-open-ticker/
+desktop-ticker/
 ├── apps/
 │   └── desktop/             # the Tauri app
 │       ├── src-tauri/       # Rust core: windows, tray, scheduler, HTTP, cache, keychain, plugin bridge (ADR 0014)

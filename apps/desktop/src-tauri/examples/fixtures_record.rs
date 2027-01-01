@@ -7,9 +7,9 @@
 use std::path::PathBuf;
 use std::process::ExitCode;
 
-use open_ticker_lib::fixtures::{self, RecordError};
-use open_ticker_lib::model::manifest::PluginManifest;
-use open_ticker_lib::net::HttpClient;
+use desktop_ticker_lib::fixtures::{self, RecordError};
+use desktop_ticker_lib::model::manifest::PluginManifest;
+use desktop_ticker_lib::net::HttpClient;
 
 #[tokio::main(flavor = "current_thread")]
 async fn main() -> ExitCode {

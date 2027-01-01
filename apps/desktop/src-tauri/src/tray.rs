@@ -153,7 +153,7 @@ pub fn build<R: Runtime>(app: &AppHandle<R>) -> tauri::Result<()> {
     let quit = MenuItem::with_id(
         app,
         TrayAction::Quit.id(),
-        "Quit Open Ticker",
+        "Quit Desktop Ticker",
         true,
         None::<&str>,
     )?;
@@ -182,7 +182,7 @@ pub fn build<R: Runtime>(app: &AppHandle<R>) -> tauri::Result<()> {
     ])?;
 
     let mut tray = TrayIconBuilder::with_id("main")
-        .tooltip("Open Ticker")
+        .tooltip("Desktop Ticker")
         .menu(&menu)
         .show_menu_on_left_click(true)
         .on_menu_event(move |app, event| {

@@ -1,5 +1,5 @@
-import { HttpError } from "@openticker/plugin-sdk";
-import { fakeContext } from "@openticker/plugin-sdk/testing";
+import { HttpError } from "@desktopticker/plugin-sdk";
+import { fakeContext } from "@desktopticker/plugin-sdk/testing";
 import { describe, expect, it } from "vitest";
 import missing from "../../../fixtures/rss-headlines/error-not-found-2026-12-06.feed.json" with {
   type: "json",

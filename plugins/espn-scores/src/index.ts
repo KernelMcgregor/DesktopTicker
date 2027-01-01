@@ -7,7 +7,7 @@ import {
   isHttpError,
   type SourceContext,
   type TickerItem,
-} from "@openticker/plugin-sdk";
+} from "@desktopticker/plugin-sdk";
 import {
   DayBoards,
   type DayWindow,

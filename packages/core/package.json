@@ -1,5 +1,5 @@
 {
-  "name": "@openticker/core",
+  "name": "@desktopticker/core",
   "private": true,
   "version": "0.0.0",
   "type": "module",

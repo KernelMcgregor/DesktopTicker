@@ -1,5 +1,5 @@
-import { LED_COLORS } from "@openticker/core";
-import type { DisplayConfig, LedConfig } from "@openticker/core/types";
+import { LED_COLORS } from "@desktopticker/core";
+import type { DisplayConfig, LedConfig } from "@desktopticker/core/types";
 import { describe, expect, it } from "vitest";
 import { fontFor, ledRows, ledStyle, unsupported } from "./display";
 

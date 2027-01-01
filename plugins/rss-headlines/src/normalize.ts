@@ -1,7 +1,7 @@
 // Pure: parsed feeds in, headline items out. The core has already turned each feed into plain-text
 // entries with http(s) links (ADR 0022); this mixes, dedupes and ages them (docs/data-sources.md,
 // "Mixing and dedupe").
-import type { Feed, TickerItem } from "@openticker/plugin-sdk";
+import type { Feed, TickerItem } from "@desktopticker/plugin-sdk";
 
 type Headline = Extract<TickerItem, { kind: "headline" }>;
 export type Category = NonNullable<Headline["category"]>;

@@ -1,6 +1,6 @@
 // The ticker's items, by source: each `items:updated` replaces its source's items whole. Pure, so
 // it's tested without Tauri.
-import type { ItemsUpdate, TickerItem } from "@openticker/core/types";
+import type { ItemsUpdate, TickerItem } from "@desktopticker/core/types";
 
 export class ItemStore {
   /** The latest update per source, in the order sources first arrived. */

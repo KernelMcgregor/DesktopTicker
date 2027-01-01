@@ -41,7 +41,7 @@ Indexes, futures, rates, weather icons and the placeholders are drawn by us, MIT
 Auto down-sampling a 500-pixel logo to 22 LEDs is good, not great. Hand-drawn pixel logos look much better, and the LED-scoreboard community already makes them. So the app accepts **logo packs**: a folder the user installs, never shipped by us.
 
 ```
-~/.openticker/logos/<pack-name>/
+~/.desktopticker/logos/<pack-name>/
 ├── pack.json                 # name, author, sizes, version
 ├── nfl/<espn-team-id>.png    # drawn at the exact LED size: 22×22, 24×24 or 14×14
 ├── ncaa/<espn-team-id>.png

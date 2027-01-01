@@ -1,4 +1,4 @@
-import type { Feed } from "@openticker/plugin-sdk";
+import type { Feed } from "@desktopticker/plugin-sdk";
 import { describe, expect, it } from "vitest";
 import ap from "../../../fixtures/rss-headlines/ap-2026-12-06.feed.json" with { type: "json" };
 import bbc from "../../../fixtures/rss-headlines/bbc-2026-12-06.feed.json" with { type: "json" };

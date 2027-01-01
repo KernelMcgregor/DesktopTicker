@@ -2,5 +2,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
-    open_ticker_lib::run()
+    desktop_ticker_lib::run()
 }

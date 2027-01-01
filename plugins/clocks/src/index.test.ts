@@ -1,4 +1,4 @@
-import { fakeContext } from "@openticker/plugin-sdk/testing";
+import { fakeContext } from "@desktopticker/plugin-sdk/testing";
 import { describe, expect, it } from "vitest";
 import manifest from "../plugin.json" with { type: "json" };
 import clocks, { type ClocksConfig, MAX_LABEL } from "./index";

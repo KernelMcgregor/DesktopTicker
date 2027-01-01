@@ -26,9 +26,9 @@ pub const PLACED_WINDOWS: [&str; 2] = [TICKER_WINDOW, SETTINGS_WINDOW];
 /// Dev builds get their own, so turning it on from `pnpm tauri dev` never replaces an installed
 /// app's entry. Don't change these after release: old entries would be left behind.
 pub const LOGIN_ITEM: &str = if cfg!(debug_assertions) {
-    "dev.openticker.desktop.dev"
+    "dev.desktopticker.desktop.dev"
 } else {
-    "dev.openticker.desktop"
+    "dev.desktopticker.desktop"
 };
 
 /// If launch at login is on, writes the entry again so it points at this copy of the app, in case
@@ -409,7 +409,7 @@ pub fn run() {
             }
         })
         .build(tauri::generate_context!())
-        .expect("error while building Open Ticker")
+        .expect("error while building Desktop Ticker")
         .run(|app, event| {
             if let tauri::RunEvent::Exit = event {
                 app.state::<Store>().save(app, &PLACED_WINDOWS);
@@ -469,7 +469,7 @@ mod tests {
 
     #[test]
     fn login_item_is_reverse_dns_and_separate_for_dev_builds() {
-        assert!(LOGIN_ITEM.starts_with("dev.openticker.desktop"));
+        assert!(LOGIN_ITEM.starts_with("dev.desktopticker.desktop"));
         assert!(!LOGIN_ITEM.contains(' '));
         assert_eq!(LOGIN_ITEM.ends_with(".dev"), cfg!(debug_assertions));
     }

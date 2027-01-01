@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Open Ticker plugin manifest",
+  "title": "Desktop Ticker plugin manifest",
   "description": "A plugin's `plugin.json`.",
   "type": "object",
   "properties": {

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Open Ticker config",
+  "title": "Desktop Ticker config",
   "description": "The whole config file.",
   "type": "object",
   "properties": {

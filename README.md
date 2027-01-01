@@ -1,4 +1,4 @@
-# Open Ticker
+# Desktop Ticker
 
 **The sportsbook board and the stock-exchange crawl, on your desktop, for anything.**
 
@@ -44,9 +44,9 @@ scripts/         GitHub bootstrap (labels, milestones, issues)
 1. Put this folder on your computer and make it a GitHub repo:
 
    ```bash
-   cd open-ticker
+   cd DesktopTicker
    git init && git add . && git commit -m "chore: project framework"
-   gh repo create KernelMcgregor/OpenTicker --public --source . --push
+   gh repo create KernelMcgregor/DesktopTicker --public --source . --push
    ```
 
 2. Set up the GitHub side (once):

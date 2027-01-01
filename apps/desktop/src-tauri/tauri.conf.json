@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Open Ticker",
+  "productName": "Desktop Ticker",
   "version": "0.1.0",
-  "identifier": "dev.openticker.desktop",
+  "identifier": "dev.desktopticker.desktop",
   "build": {
     "beforeDevCommand": "pnpm dev",
     "devUrl": "http://localhost:1420",
@@ -14,7 +14,7 @@
     "windows": [
       {
         "label": "ticker",
-        "title": "Open Ticker",
+        "title": "Desktop Ticker",
         "url": "ticker/index.html",
         "width": 960,
         "height": 96,
@@ -32,7 +32,7 @@
       },
       {
         "label": "settings",
-        "title": "Open Ticker Settings",
+        "title": "Desktop Ticker Settings",
         "url": "settings/index.html",
         "width": 720,
         "height": 520,

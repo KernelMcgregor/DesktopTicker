@@ -3,8 +3,8 @@
 // each with its source's items. A source whose label lists groups plays one channel per item
 // `group` instead (one per league, ADR 0032). Pure, so it's tested without a window. Which
 // channels are empty is the view's to decide: it lays them out.
-import { type Channel, COLORS, ledSafe, parseHex } from "@openticker/core";
-import type { ChannelConfig, GroupLabel, TickerItem } from "@openticker/core/types";
+import { type Channel, COLORS, ledSafe, parseHex } from "@desktopticker/core";
+import type { ChannelConfig, GroupLabel, TickerItem } from "@desktopticker/core/types";
 
 /** Where the items come from: the store, by source. */
 export interface ItemsBySource {

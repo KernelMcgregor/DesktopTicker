@@ -1,5 +1,5 @@
-import { HttpError, type TickerItem } from "@openticker/plugin-sdk";
-import { fakeContext } from "@openticker/plugin-sdk/testing";
+import { HttpError, type TickerItem } from "@desktopticker/plugin-sdk";
+import { fakeContext } from "@desktopticker/plugin-sdk/testing";
 import { describe, expect, it } from "vitest";
 import mlb from "../../../fixtures/espn-scores/mlb-scoreboard-2026-12-06.json" with {
   type: "json",

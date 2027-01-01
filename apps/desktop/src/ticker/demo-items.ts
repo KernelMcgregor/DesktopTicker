@@ -1,5 +1,5 @@
-import type { TickerItem } from "@openticker/core";
-import type { ChannelConfig } from "@openticker/core/types";
+import type { TickerItem } from "@desktopticker/core";
+import type { ChannelConfig } from "@desktopticker/core/types";
 
 const base = { source: "demo", updatedAt: Date.now() };
 const clocks = { ...base, source: "demo-clocks" };

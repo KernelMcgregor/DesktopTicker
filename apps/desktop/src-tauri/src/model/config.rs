@@ -12,7 +12,7 @@ use ts_rs::TS;
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize, TS, JsonSchema, Default)]
 #[serde(rename_all = "camelCase", deny_unknown_fields, default)]
 #[ts(export)]
-#[schemars(title = "Open Ticker config")]
+#[schemars(title = "Desktop Ticker config")]
 pub struct Config {
     /// The JSON Schema the file follows, for editors. Ignored by the app.
     #[serde(rename = "$schema", skip_serializing_if = "Option::is_none")]

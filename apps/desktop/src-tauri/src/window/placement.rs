@@ -438,7 +438,7 @@ mod tests {
     #[test]
     fn store_round_trips_and_survives_bad_files() {
         let dir =
-            std::env::temp_dir().join(format!("open-ticker-placement-{}", std::process::id()));
+            std::env::temp_dir().join(format!("desktop-ticker-placement-{}", std::process::id()));
         let path = dir.join("placement.json");
         let mut placements = Placements::new();
         placements.insert("ticker".into(), rect(5360.0, 25.0, 240.0, 1055.0));

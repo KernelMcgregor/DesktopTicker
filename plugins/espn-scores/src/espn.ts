@@ -1,6 +1,6 @@
 // ESPN's site API, one function per endpoint, each returning the raw JSON. The API is
 // undocumented, so every bit of parsing is in normalize.ts (README.md); nothing here reads a field.
-import type { Http } from "@openticker/plugin-sdk";
+import type { Http } from "@desktopticker/plugin-sdk";
 
 /** The sports this plugin knows how to read; each has its own rules in normalize.ts. */
 export const SPORTS = ["football", "basketball", "hockey", "baseball", "soccer"] as const;

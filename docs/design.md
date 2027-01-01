@@ -1,6 +1,6 @@
 # Design brief
 
-How Open Ticker looks and moves. Required reading for any work in the renderer, the ticker window or the settings window. Behaviour is in `docs/spec.md`; this file is about the look.
+How Desktop Ticker looks and moves. Required reading for any work in the renderer, the ticker window or the settings window. Behaviour is in `docs/spec.md`; this file is about the look.
 
 ## The idea in one line
 

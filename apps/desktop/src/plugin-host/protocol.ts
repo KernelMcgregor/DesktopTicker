@@ -9,14 +9,14 @@ import type {
   PluginResult,
   ReadAs,
   WireHttpAuth,
-} from "@openticker/core/types";
+} from "@desktopticker/core/types";
 import {
   type FetchResult,
   HttpError,
   type HttpOptions,
   isHttpError,
   type SourceContext,
-} from "@openticker/plugin-sdk";
+} from "@desktopticker/plugin-sdk";
 
 /** Page to worker. */
 export type ToWorker =

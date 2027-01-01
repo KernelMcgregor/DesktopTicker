@@ -2,7 +2,7 @@
 // a `Quote`, and `defineQuoteSource()` makes any provider a source. Plugins never import each other
 // (ADR 0004), so Yahoo (the default) and the keyed providers (Finnhub…) share the watchlist, the
 // item and the pacing through here, and differ only in how one symbol is read.
-// `import { defineQuoteSource } from "@openticker/plugin-sdk/stocks"`.
+// `import { defineQuoteSource } from "@desktopticker/plugin-sdk/stocks"`.
 
 import {
   defineSource,

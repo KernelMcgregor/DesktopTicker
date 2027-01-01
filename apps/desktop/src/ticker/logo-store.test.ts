@@ -1,4 +1,4 @@
-import type { DecodeImage, RgbaImage } from "@openticker/core";
+import type { DecodeImage, RgbaImage } from "@desktopticker/core";
 import { describe, expect, it, vi } from "vitest";
 import { type FetchLogo, LogoStore, RETRY_MS, readLogo } from "./logo-store";
 

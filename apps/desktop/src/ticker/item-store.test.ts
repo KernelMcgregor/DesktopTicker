@@ -1,4 +1,4 @@
-import type { ItemsUpdate, TickerItem } from "@openticker/core/types";
+import type { ItemsUpdate, TickerItem } from "@desktopticker/core/types";
 import { describe, expect, it } from "vitest";
 import { ItemStore } from "./item-store";
 
